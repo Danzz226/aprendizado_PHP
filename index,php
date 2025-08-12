@@ -1,0 +1,26 @@
+<?php
+
+
+$combos = [ // array multidimensional
+    ["Vodka + Batata Frita", "R$27,90", "Batata frita crocante com queijo derretido"],
+
+    ["Gim Tônica + Bolinho de Queijo", "R$50,99", "6 unidades de bolinho de queijo caseiro"],
+
+    ["Refrigerante + X-Burger", "R$12,99", "Hambúrguer artesanal com queijo e bacon"],
+
+    ["Cerveja + Porção de Amendoim", "R$24,50", "Amendoim torrado e temperado"], 
+
+    ["Caipirinha + Pastel", "R$18,75", "Pastel de carne ou queijo"],
+
+    ["Vinho + Tabua de Frios", "R$65,00", "Queijos, salames e acompanhamentos"]
+
+]; //aqui fazemos uma lista com algumas listas dentro, assim, quando puxamos o indice de um item podemos puxar os outros indices junto
+
+foreach($combos as $menu) {
+    echo("==== MENU =====\n")
+    echo "Bebida: " . $menu[0] . "\n";
+    echo "Valor: " . $menu[1] . "\n";
+    echo "Acompanhamento: " . $menu[2] . "\n";
+    echo "-----------------\n";
+}
+//foreach é um loop especifico para percorrer arrays
